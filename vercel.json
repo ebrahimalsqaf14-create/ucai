@@ -1,9 +1,8 @@
 {
-  "redirects": [
+  "rewrites": [
     {
       "source": "/(.*)",
-      "destination": "https://trycloudflare.com",
-      "permanent": false
+      "destination": "https://fbdee5b3c4ec94.app.lhr.life/$1"
     }
   ]
 }
