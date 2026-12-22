@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/(.*)",
-      "destination": "https://hours-coordinated-cooperative-lewis.trycloudflare.com//$1"
+      "destination": " https://custody-named-ferrari-greater.trycloudflare.com/$1"
     }
   ]
 }
