@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/(.*)",
-      "destination": "https://fbdee5b3c4ec94.app.lhr.life/$1"
+      "destination": "https://hours-coordinated-cooperative-lewis.trycloudflare.com//$1"
     }
   ]
 }
