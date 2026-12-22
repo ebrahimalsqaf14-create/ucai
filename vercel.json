@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/(.*)",
-      "destination": " https://custody-named-ferrari-greater.trycloudflare.com/$1"
+      "destination": "  https://reasonable-berlin-pos-reduced.trycloudflare.com/$1"
     }
   ]
 }
