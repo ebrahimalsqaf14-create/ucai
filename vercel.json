@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/(.*)",
-      "destination": "  https://romance-poor-lyrics-senate.trycloudflare.com/$1"
+      "destination": "   https://meets-fairfield-permits-seem.trycloudflare.com/$1"
     }
   ]
 }
